@@ -1,5 +1,3 @@
-# TestNG
-
 >TestNG是一个开源自动化测试框架，其灵感来自JUnit和NUnit。
 
 
@@ -32,9 +30,6 @@ TestNG的特点
 12. @Listeners	定义一个测试类的监听器。
 13. @Parameters	  设置参数，用以传递给测试方法
 
-***整体运行流程如下：***
-![Alt text](./1428648081317.png)
-备注：如果有beforeSuit的话，则在beforeTestClass之前被运行；同理，afterSuit最后运行
 #### @Test方法常用属性
 1. alwaysRun    如果设置为true，这个测试方法将总是运行，甚至当它依赖的方法失败时。
 2. dataProvider    设定这个测试方法的data provider的名称
@@ -372,9 +367,6 @@ public class DataProviderTest {
 
 #### 失败和重运行机制
 一旦 TestNG 中出现失败，它就会创建一个 XML 配置文件，对失败的测试加以说明。如果利用这个文件执行 TestNG 运行程序，TestNG 就只运行失败的测试。运行小的测试套件时，这个特性似乎没什么大不了。但是如果您的测试套件规模较大，您很快就会体会到它的好处。
-
- `testng-failed.xml`
- ![Alt text](./1428652261718.png)
 
 
 ### TestNG与 JUnit的对比
